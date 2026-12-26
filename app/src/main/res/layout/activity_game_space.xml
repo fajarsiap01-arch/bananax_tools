@@ -1,0 +1,132 @@
+l<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:background="#060A08"
+    android:padding="20dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:text="Ruang Game"
+        android:textColor="#FFFFFF"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_gravity="center_horizontal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <TextView
+        android:id="@+id/tvClockStatus"
+        android:text="07:10  •  89%"
+        android:textColor="#8EA096"
+        android:textSize="12sp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="20dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <TextView
+        android:id="@+id/tvTitle"
+        android:text="Free Fire"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="14dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:background="@drawable/bg_panel"
+        android:padding="18dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:text="Grafis"
+            android:textColor="#00E0A4"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_gravity="center_horizontal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <TextView
+            android:text="Pemfilteran Tekstur"
+            android:textColor="#FFFFFF"
+            android:textSize="13sp"
+            android:layout_marginTop="14dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <SeekBar
+            android:id="@+id/sbTexture"
+            android:max="100"
+            android:progress="35"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <Switch
+            android:id="@+id/swSharp"
+            android:text="Piksel Tajam"
+            android:textColor="#FFFFFF"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <TextView
+            android:id="@+id/tvModeStatus"
+            android:text="MODE GAME  •  KOMPETITIF"
+            android:textColor="#00E0A4"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:layout_marginTop="14dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_marginTop="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <Button
+                android:id="@+id/btnModeNormal"
+                android:text="Normal"
+                android:textColor="#FFFFFF"
+                android:background="@drawable/bg_card"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="56dp" />
+
+            <Button
+                android:id="@+id/btnModeCompetitive"
+                android:text="Kompetitif"
+                android:textColor="#060A08"
+                android:background="@drawable/bg_btn_green"
+                android:layout_marginStart="10dp"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="56dp" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnLaunchNow"
+            android:text="▶  LUNCURKAN"
+            android:textColor="#060A08"
+            android:textStyle="bold"
+            android:background="@drawable/bg_btn_green"
+            android:layout_marginTop="18dp"
+            android:layout_width="match_parent"
+            android:layout_height="56dp" />
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnBack"
+        android:text="Kembali"
+        android:textColor="#00E0A4"
+        android:background="@drawable/bg_card"
+        android:layout_marginTop="18dp"
+        android:layout_width="match_parent"
+        android:layout_height="48dp" />
+</LinearLayout>
