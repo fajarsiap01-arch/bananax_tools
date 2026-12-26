@@ -1,3 +1,0 @@
--keep class rikka.shizuku.** { *; }
--keep class com.bananax.tools.ShellRunner { *; }
--dontwarn rikka.shizuku.**
